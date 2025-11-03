@@ -14,7 +14,7 @@ NAME = __name__.split('.')[-1] # package name (e.g. 'foo' or 'foo_bar')
 VERSION = '2012.11.27' # for simplicity, use same version x.y.z as bundled files
                        # additionally we append .b for our build number, so we
                        # can release new builds with fixes for xstatic stuff.
-BUILD = '1' # our package build number, so we can release new builds
+BUILD = '2' # our package build number, so we can release new builds
             # with fixes for xstatic stuff.
 
 PACKAGE_VERSION = VERSION + '.' + BUILD # version used for PyPi

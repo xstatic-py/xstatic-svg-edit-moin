@@ -6,3 +6,6 @@ MANIFEST
 .DS_Store
 .orig
 .rej
+# pixi environments
+.pixi/*
+!.pixi/config.toml
