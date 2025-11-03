@@ -1,0 +1,8 @@
+*.pyc
+*.pyo
+dist/
+XStatic_svg_edit_moin.egg-info
+MANIFEST
+.DS_Store
+.orig
+.rej
